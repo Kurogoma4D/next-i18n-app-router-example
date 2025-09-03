@@ -1,0 +1,13 @@
+{
+  "greeting": {
+    "title": "Hello!",
+    "morning": "Good morning",
+    "afternoon": "Good afternoon",
+    "evening": "Good evening",
+    "night": "Good night",
+    "welcome": "Welcome!",
+    "currentLanguage": "Current Language",
+    "switchLanguage": "Switch Language",
+    "selectLanguage": "Select Language"
+  }
+}

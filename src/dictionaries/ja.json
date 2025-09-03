@@ -1,0 +1,13 @@
+{
+  "greeting": {
+    "title": "こんにちは！",
+    "morning": "おはようございます",
+    "afternoon": "こんにちは",
+    "evening": "こんばんは",
+    "night": "おやすみなさい",
+    "welcome": "ようこそ！",
+    "currentLanguage": "現在の言語",
+    "switchLanguage": "言語を切り替える",
+    "selectLanguage": "言語を選択"
+  }
+}
